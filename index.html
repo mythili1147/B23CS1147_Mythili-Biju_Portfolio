@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mythili Biju — Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="logo">MB<span class="logo-dot">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internship">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-inner hero-flex">
+        <div class="hero-copy">
+        <p class="eyebrow">// student.status = "building"</p>
+        <h1>Mythili Biju</h1>
+        <p class="tagline">Final-year CSE student who turns messy real-world problems into working, data-driven systems.</p>
+
+        <div class="hero-readout" aria-label="quick facts">
+          <div class="readout-item">
+            <span class="readout-label">focus</span>
+            <span class="readout-value">AI/ML · Full-Stack (MERN)</span>
+          </div>
+          <div class="readout-item">
+            <span class="readout-label">based in</span>
+            <span class="readout-value">Thiruvananthapuram, Kerala</span>
+          </div>
+          <div class="readout-item">
+            <span class="readout-label">status</span>
+            <span class="readout-value"><span class="status-dot"></span> open to opportunities</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">See my projects</a>
+          <a href="resume/Mythili_Biju_Resume.pdf" class="btn btn-outline" download>Download résumé ↓</a>
+        </div>
+        </div>
+
+        <img src="images/profile.jpg" alt="Monogram illustration representing Mythili Biju" class="hero-photo">
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="section-inner about-grid">
+        <div class="section-heading">
+          <span class="section-tag">01</span>
+          <h2>About Me</h2>
+        </div>
+        <article class="about-content">
+          <p>I'm a final-year Computer Science Engineering student with a strong base in
+            Data Structures &amp; Algorithms and hands-on experience across Python, JavaScript,
+            and full-stack web development. I like building things end-to-end — from writing
+            clean, logical code to shipping a working prototype someone can actually click through.</p>
+          <p>Lately I've been pulled toward AI/ML and its practical applications: my flagship
+            project uses computer vision and gradient boosting to flag crowd-crush risk before
+            it happens. I'm always looking for the next real-world problem to throw a model,
+            an API, or a UI at.</p>
+          <aside class="pull-quote">
+            "I enjoy the part where the prototype actually works."
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section section-alt">
+      <div class="section-inner">
+        <div class="section-heading">
+          <span class="section-tag">02</span>
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-block">
+            <h3>Core proficiency</h3>
+            <dl class="skill-dl" id="skillDl">
+              <!-- populated by JS from the skills data array -->
+            </dl>
+          </div>
+
+          <div class="skills-block">
+            <h3>Full toolbox</h3>
+            <ul class="skill-tools" id="skillTools">
+              <!-- populated by JS -->
+            </ul>
+
+            <h3 class="soft-heading">Soft skills</h3>
+            <ul class="skill-tools soft">
+              <li>Problem-solving</li>
+              <li>Teamwork</li>
+              <li>Adaptability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <div class="section-inner">
+        <div class="section-heading">
+          <span class="section-tag">03</span>
+          <h2>Projects</h2>
+        </div>
+
+
+        <div class="project-filters" id="projectFilters" role="group" aria-label="Filter projects by technology">
+          <!-- populated by JS -->
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTERNSHIP ============ -->
+    <section id="internship" class="section section-alt">
+      <div class="section-inner">
+        <div class="section-heading">
+          <span class="section-tag">04</span>
+          <h2>Experience &amp; Training</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Full Stack Developer Trainee</h3>
+              <p class="timeline-org">ICT Academy of Kerala · Dec 2024 – Jan 2025</p>
+              <p>Completed Full Stack (MERN) training — HTML, CSS, JavaScript, React, Node.js,
+                Express.js and MongoDB — and built a Bookstore Management System as the
+                capstone project.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Participant — Intel Unnati Program</h3>
+              <p class="timeline-org">Intel · May 2024 – Jul 2024</p>
+              <p>Explored Generative AI applications in the food industry as part of the
+                "Generative AI Kitchen for India" project.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section">
+      <div class="section-inner">
+        <div class="section-heading">
+          <span class="section-tag">05</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="edu-table">
+            <thead>
+              <tr>
+                <th scope="col">Institution</th>
+                <th scope="col">Degree / Role</th>
+                <th scope="col">Duration</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Institution">Mar Baselios College of Engineering &amp; Technology</td>
+                <td data-label="Degree/Role">B.Tech, Computer Science Engineering</td>
+                <td data-label="Duration">2023 – 2027</td>
+                <td data-label="Details">Nallanchira, Thiruvananthapuram</td>
+              </tr>
+              <tr>
+                <td data-label="Institution">Sree Narayana Public School</td>
+                <td data-label="Degree/Role">Higher Secondary (Class 12)</td>
+                <td data-label="Duration">2023</td>
+                <td data-label="Details">Vadakkevila, Kollam</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="cert-heading">Certifications</h3>
+        <ol class="cert-list">
+          <li>Data Analytics with Python — NPTEL (IIT Roorkee), Jan–Apr 2026</li>
+          <li>Machine Learning &amp; Deep Learning: Fundamentals and Applications — NPTEL (IIT Guwahati), Jul–Oct 2025</li>
+          <li>Front End Web Development (Project-Based) — IBM SkillsBuild / CSRBOX, Jul–Aug 2025</li>
+          <li>Problem Solving Through Programming in C — NPTEL (IIT Kharagpur), Jul–Oct 2024</li>
+          <li>Java Programming — Infosys Springboard, Aug 2024</li>
+          <li>Python Fundamentals — Infosys Springboard, Mar 2024</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-alt">
+      <div class="section-inner contact-grid">
+        <div>
+          <div class="section-heading">
+            <span class="section-tag">06</span>
+            <h2>Contact</h2>
+          </div>
+          <p class="section-lede">Recruiting, collaborating, or just want to talk code? Reach out.</p>
+
+          <ul class="contact-links">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:mythilibiju2006@gmail.com">mythilibiju2006@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918590071277">+91 85900 71277</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/mythili-biju-562a39308" target="_blank" rel="noopener">linkedin.com/in/mythili-biju</a>
+            </li>
+            <li>
+              <span class="contact-label">Résumé</span>
+              <a href="resume/Mythili_Biju_Resume.pdf" download>Download PDF ↓</a>
+            </li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="What's on your mind?"></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submitBtn">Send message</button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> Mythili Biju. Built with vanilla HTML, CSS &amp; JS.</p>
+      <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
